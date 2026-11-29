@@ -43,7 +43,7 @@
             "open_issues": 15,
             "owner": "akveo",
             "repo": "react-native-ui-kitten",
-            "stars": 10668,
+            "stars": 10669,
             "topics": [
               "design-system",
               "eva-design-system",
@@ -227,7 +227,7 @@
             "open_issues": 377,
             "owner": "GeekyAnts",
             "repo": "NativeBase",
-            "stars": 20362,
+            "stars": 20363,
             "topics": [
               "android",
               "hacktoberfest",
@@ -261,10 +261,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T08:54:43Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "lottie-react-native",
             "repo": "lottie-react-native",
-            "stars": 17221,
+            "stars": 17225,
             "topics": [
               "after-effects",
               "animations",
@@ -291,7 +291,7 @@
             "open_issues": 14,
             "owner": "oblador",
             "repo": "react-native-vector-icons",
-            "stars": 17931,
+            "stars": 17933,
             "topics": [
               "icon",
               "icon-pack",
@@ -317,7 +317,7 @@
             "open_issues": 106,
             "owner": "react-native-maps",
             "repo": "react-native-maps",
-            "stars": 16011,
+            "stars": 16014,
             "topics": [
               "google-maps",
               "maps",
@@ -342,7 +342,7 @@
             "open_issues": 779,
             "owner": "leecade",
             "repo": "react-native-swiper",
-            "stars": 10472,
+            "stars": 10474,
             "topics": [
               "react",
               "react-native",
@@ -367,7 +367,7 @@
             "open_issues": 3,
             "owner": "FaridSafi",
             "repo": "react-native-gifted-chat",
-            "stars": 14447,
+            "stars": 14449,
             "topics": [
               "chat",
               "component",
@@ -418,7 +418,7 @@
             "open_issues": 356,
             "owner": "react-native-image-picker",
             "repo": "react-native-image-picker",
-            "stars": 8630,
+            "stars": 8631,
             "topics": [
               "image-picker",
               "picker",
@@ -443,7 +443,7 @@
             "open_issues": 403,
             "owner": "meliorence",
             "repo": "react-native-snap-carousel",
-            "stars": 10481,
+            "stars": 10483,
             "topics": [
               "advanced-effects",
               "carousel",
@@ -471,7 +471,7 @@
             "open_issues": 141,
             "owner": "wix",
             "repo": "react-native-calendars",
-            "stars": 10325,
+            "stars": 10327,
             "topics": [
               "android",
               "calendar",
@@ -496,10 +496,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-18T14:04:43Z",
-            "open_issues": 287,
+            "open_issues": 289,
             "owner": "software-mansion",
             "repo": "react-native-svg",
-            "stars": 8013,
+            "stars": 8015,
             "topics": []
           },
           "first_seen": "2026-08-28T17:05:28.169Z"
@@ -600,7 +600,7 @@
             "open_issues": 250,
             "owner": "margelo",
             "repo": "react-native-blur",
-            "stars": 3875,
+            "stars": 3876,
             "topics": [
               "react-native",
               "react-native-blur",
@@ -2606,8 +2606,8 @@
             "id": 52279702,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-21T22:28:20Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-28T22:26:50Z",
+            "open_issues": 5,
             "owner": "byteburgers",
             "repo": "react-native-autocomplete-input",
             "stars": 872,
@@ -8250,7 +8250,7 @@
             "open_issues": 63,
             "owner": "wix",
             "repo": "react-native-navigation",
-            "stars": 13168,
+            "stars": 13170,
             "topics": [
               "hacktoberfest",
               "navigation",
@@ -8364,7 +8364,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:47:22.404Z",
+    "last_updated": "2026-11-29T13:54:15.623Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome React Native UI components updated weekly",
